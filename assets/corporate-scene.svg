@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+<title>Corporate event illustration</title><desc>Illustrated corporate team building scene at Wema Gardens.</desc>
+<defs>
+<linearGradient id="bg" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#eee7e2"/><stop offset="1" stop-color="#fbfaf8"/></linearGradient>
+<linearGradient id="ground" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#9ab9aa"/><stop offset="1" stop-color="#3f7f68"/></linearGradient>
+</defs>
+<rect width="1200" height="900" fill="url(#bg)"/>
+<rect y="565" width="1200" height="335" fill="url(#ground)"/>
+<circle cx="1030" cy="145" r="80" fill="#f5efec"/>
+<rect x="270" y="290" width="660" height="320" rx="30" fill="#f5efe6"/>
+<rect x="315" y="338" width="570" height="220" rx="24" fill="#fffaf5" stroke="#e6d9c7" stroke-width="10"/>
+<rect x="385" y="405" width="220" height="18" rx="9" fill="#c59758"/>
+<rect x="385" y="445" width="330" height="16" rx="8" fill="#d0b58a"/>
+<rect x="385" y="482" width="280" height="16" rx="8" fill="#d0b58a"/>
+<rect x="735" y="393" width="90" height="90" rx="20" fill="#307f68"/>
+<path d="M118 565c50-158 110-230 175-230 62 0 115 78 156 230" fill="#266d58"/>
+<path d="M778 565c48-132 101-194 160-194 63 0 116 67 158 194" fill="#266d58"/>
+<g fill="#f4eee4" opacity=".95"><circle cx="430" cy="670" r="30"/><circle cx="530" cy="670" r="30"/><circle cx="630" cy="670" r="30"/><circle cx="730" cy="670" r="30"/></g>
+<g fill="#be9153"><rect x="420" y="710" width="20" height="70" rx="10"/><rect x="520" y="710" width="20" height="70" rx="10"/><rect x="620" y="710" width="20" height="70" rx="10"/><rect x="720" y="710" width="20" height="70" rx="10"/></g>
+</svg>

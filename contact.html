@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" href="assets/favicon.png" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="stylesheet" href="styles.css" />
+
+  <title>Book Wema Gardens</title>
+  <meta name="description" content="Contact Wema Gardens to ask about availability, event fit and booking details for your celebration." />
+</head>
+<body data-page="contact">
+<div class="page-shell">
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="index.html" class="brand" aria-label="Wema Gardens home">
+      <img src="assets/logo.png" alt="Wema Gardens logo" />
+      <div class="brand-copy">
+        <strong>Wema Gardens</strong>
+        <span>Celebrate life, love and legacy</span>
+      </div>
+    </a>
+    <button class="mobile-toggle" data-nav-toggle aria-controls="site-nav" aria-expanded="false" aria-label="Open navigation menu">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+    <nav class="site-nav" id="site-nav" data-nav>
+      <div class="nav-links">
+        <a class="nav-link" data-page-link="home" href="index.html">Home</a>
+        <a class="nav-link" data-page-link="events" href="events.html">Events</a>
+        <a class="nav-link" data-page-link="gallery" href="gallery.html">Gallery</a>
+        <a class="nav-link" data-page-link="team" href="directors.html">Team</a>
+        <a class="nav-link" data-page-link="about" href="about.html">About</a>
+        <a class="nav-link" data-page-link="contact" href="contact.html">Book</a>
+      </div>
+      <div class="nav-actions">
+        <a class="button small" href="contact.html">Book now</a>
+        <button class="theme-toggle" type="button" data-theme-toggle><span data-theme-label>Dark</span></button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="page-hero">
+    <div class="container page-hero-wrap">
+      <div class="surface-card page-hero-copy">
+        <span class="eyebrow">Bookings</span>
+        <h1>Tell us about your event.</h1>
+        <p>Use the form to send a booking enquiry. On a static host, the button opens your email app with the details filled in so nothing breaks.</p>
+      </div>
+      <div class="media-frame page-hero-media"><img src="assets/gallery-grounds.jpg" alt="Venue overview" /></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container form-layout">
+      <article class="surface-card contact-card">
+        <h2 class="card-title">Get in touch</h2>
+        <p class="card-text">Use whichever route is fastest for you.</p>
+        <ul class="inline-list">
+          <li><span class="icon-pill">☎</span><div><strong>Phone</strong><div class="meta">+254 700 000 000</div></div></li>
+          <li><span class="icon-pill">✉</span><div><strong>Email</strong><div class="meta">info@wemagardens.co.ke</div></div></li>
+          <li><span class="icon-pill">⌂</span><div><strong>Location</strong><div class="meta">Kiandieri, Kerugoya</div></div></li>
+          <li><span class="icon-pill">⏰</span><div><strong>Hours</strong><div class="meta">Mon to Sat · 9:00am to 5:00pm</div></div></li>
+        </ul>
+      </article>
+      <article class="surface-card form-card">
+        <h2 class="card-title">Booking form</h2>
+        <form data-booking-form>
+          <div class="form-grid">
+            <label class="form-field"><span class="label">Full name</span><input class="input" type="text" name="name" placeholder="Your full name" required /></label>
+            <label class="form-field"><span class="label">Email</span><input class="input" type="email" name="email" placeholder="you@example.com" required /></label>
+            <label class="form-field"><span class="label">Phone</span><input class="input" type="tel" name="phone" placeholder="Your phone number" /></label>
+            <label class="form-field"><span class="label">Preferred date</span><input class="input" type="date" name="date" required /></label>
+            <label class="form-field"><span class="label">Event type</span>
+              <select class="select" name="eventType" required>
+                <option value="">Select event type</option>
+                <option>Wedding</option>
+                <option>Birthday</option>
+                <option>Team building</option>
+                <option>Private function</option>
+                <option>Other</option>
+              </select>
+            </label>
+            <label class="form-field"><span class="label">Expected guests</span><input class="input" type="text" name="guests" placeholder="Approximate number" /></label>
+            <label class="form-field full"><span class="label">Event notes</span><textarea class="textarea" name="notes" placeholder="Tell us what you are planning, the mood you want, timing, or anything important."></textarea></label>
+          </div>
+          <div class="button-row">
+            <button class="button" type="submit">Send enquiry</button>
+            <a class="button secondary" href="mailto:info@wemagardens.co.ke">Email directly</a>
+          </div>
+          <p class="form-note">This form is built to stay reliable on GitHub Pages. It opens your email app with the enquiry details prefilled.</p>
+        </form>
+      </article>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container faq-grid">
+      <details class="faq-card" open>
+        <summary>How do I know if my date is available?<span>+</span></summary>
+        <p>Send the enquiry with your preferred date and event type. That is the fastest way to start the conversation.</p>
+      </details>
+      <details class="faq-card">
+        <summary>Can the venue support custom setups?<span>+</span></summary>
+        <p>Yes. The venue is positioned to handle weddings, birthdays, team gatherings and custom private functions.</p>
+      </details>
+      <details class="faq-card">
+        <summary>What if I am still comparing venues?<span>+</span></summary>
+        <p>That is fine. Use the enquiry form to ask fit questions before making a final decision.</p>
+      </details>
+      <details class="faq-card">
+        <summary>Can I request a site visit?<span>+</span></summary>
+        <p>Yes. Mention that in the notes field so the discussion starts from the right place.</p>
+      </details>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="index.html">
+          <img src="assets/logo.png" alt="Wema Gardens logo" />
+          <div>
+            <strong>Wema Gardens</strong>
+            <div class="footer-meta">Kiandieri, Kerugoya</div>
+          </div>
+        </a>
+        <p class="footer-meta" style="margin-top:0.9rem; max-width:34rem;">A warm, flexible venue for weddings, birthdays, team-building days and meaningful gatherings.</p>
+      </div>
+      <div class="footer-links">
+        <strong>Explore</strong>
+        <a href="events.html">Events & packages</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="about.html">About the venue</a>
+        <a href="contact.html">Book a date</a>
+      </div>
+      <div class="footer-contact">
+        <strong>Contact</strong>
+        <a href="tel:+254700000000">+254 700 000 000</a>
+        <a href="mailto:info@wemagardens.co.ke">info@wemagardens.co.ke</a>
+        <span class="footer-meta">Mon to Sat · 9:00am to 5:00pm</span>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 Wema Gardens. All rights reserved.</span>
+      <span>Built as a static site, ready for GitHub Pages.</span>
+    </div>
+  </div>
+</footer>
+
+</div>
+<script src="scripts.js"></script>
+</body>
+</html>

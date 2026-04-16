@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+<title>Birthday setup illustration</title><desc>Illustrated birthday party scene for Wema Gardens.</desc>
+<defs>
+<linearGradient id="bg" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#f3e8e3"/><stop offset="1" stop-color="#fffdfb"/></linearGradient>
+<linearGradient id="ground" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#96b7a4"/><stop offset="1" stop-color="#418269"/></linearGradient>
+</defs>
+<rect width="1200" height="900" fill="url(#bg)"/>
+<rect y="570" width="1200" height="330" fill="url(#ground)"/>
+<circle cx="1030" cy="148" r="78" fill="#fbf5f2"/>
+<rect x="270" y="470" width="660" height="36" rx="18" fill="#decfb8"/>
+<rect x="300" y="506" width="600" height="38" rx="19" fill="#efe6d9"/>
+<g>
+<ellipse cx="380" cy="430" rx="52" ry="66" fill="#8fd3c3"/><ellipse cx="438" cy="392" rx="52" ry="66" fill="#f0b8a8"/>
+<ellipse cx="496" cy="430" rx="52" ry="66" fill="#f6e09b"/><ellipse cx="554" cy="392" rx="52" ry="66" fill="#c7b3f2"/>
+<ellipse cx="612" cy="430" rx="52" ry="66" fill="#91b9ef"/><ellipse cx="670" cy="392" rx="52" ry="66" fill="#f4b6c7"/>
+<ellipse cx="728" cy="430" rx="52" ry="66" fill="#9fd7a7"/><ellipse cx="786" cy="392" rx="52" ry="66" fill="#f4c886"/>
+</g>
+<rect x="455" y="585" width="290" height="132" rx="26" fill="#fcf6ef"/>
+<rect x="485" y="558" width="230" height="50" rx="18" fill="#fff4e9"/>
+<g fill="#cb995b"><rect x="518" y="521" width="10" height="42" rx="5"/><rect x="595" y="521" width="10" height="42" rx="5"/><rect x="672" y="521" width="10" height="42" rx="5"/></g>
+<g fill="#ffdc77"><path d="M523 512c8-15 8-24 0-35-8 11-8 20 0 35Z"/><path d="M600 512c8-15 8-24 0-35-8 11-8 20 0 35Z"/><path d="M677 512c8-15 8-24 0-35-8 11-8 20 0 35Z"/></g>
+<path d="M95 570c52-156 114-226 176-226 59 0 112 74 151 226" fill="#226e57"/>
+<path d="M787 570c42-114 93-168 149-168 60 0 111 57 151 168" fill="#226e57"/>
+</svg>
